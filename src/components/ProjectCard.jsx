@@ -3,6 +3,10 @@ import { Link } from "react-router-dom";
 export default function ProjectCard({ project }) {
   return (
     <Link to={`/projets/${project.slug}`} className="card">
+      {project.cover && (
+        <img src={project.cover} alt="" className="card-cover" />
+      )}
+
       <div className="card-top">
         <span>{project.number}</span>
         <span>

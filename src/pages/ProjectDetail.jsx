@@ -64,6 +64,17 @@ export default function ProjectDetail() {
         )}
       </div>
 
+      {project.images && project.images.length > 0 && (
+        <div className="gallery">
+          {project.images.map((img) => (
+            <figure key={img.src}>
+              <img src={img.src} alt={img.alt} loading="lazy" />
+              <figcaption>{img.caption}</figcaption>
+            </figure>
+          ))}
+        </div>
+      )}
+
       <div className="case">
         <section>
           <h2>Le problème</h2>
