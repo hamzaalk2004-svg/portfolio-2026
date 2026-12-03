@@ -1,11 +1,11 @@
 export const profile = {
-    name: "Hamza",
+    name: "Hamza Alkoum",
     title: "Développeur web",
-    location: "Rabat, Maroc",
-    email: "",
+    location: "Salé, Maroc",
+    email: "hamzaalk2004@gmail.com",
     github: "https://github.com/hamzaalk2004-svg",
     linkedin: "",
-    availability: "",
+    availability: "Disponible pour un stage ou un premier emploi",
     cv: "/cv-hamza.pdf",
     languages: [
       { name: "Arabe", level: "" },
